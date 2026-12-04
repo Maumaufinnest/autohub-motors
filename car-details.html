@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicle Details | AutoHub Motors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">
+            AUTOHUB <span>MOTORS</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="cars-banner">
+        <h1>VEHICLE DETAILS</h1>
+        <p>Discover your next dream car.</p>
+    </section>
+
+
+    <!-- VEHICLE DETAILS -->
+    <section class="details-section">
+
+        <a href="cars.html" class="back-link">
+            &larr; Back to Our Cars
+        </a>
+
+        <div class="details-container">
+
+            <!-- VEHICLE IMAGE -->
+           
+		
+<div class="details-image">
+
+    <img
+        id="detailImage"
+        src="images/car1.jpg"
+        alt="Vehicle photograph"
+        class="main-vehicle-image"
+    >
+
+    <div class="gallery-thumbnails" id="galleryThumbnails">
+    </div>
+
+</div>
+
+<!-- FULL-SCREEN IMAGE VIEWER -->
+<div class="image-lightbox" id="imageLightbox">
+
+    <button
+        type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image viewer"
+    >
+        &times;
+    </button>
+
+    <button
+        type="button"
+        class="lightbox-prev"
+        id="lightboxPrev"
+        aria-label="Previous image"
+    >
+        &#10094;
+    </button>
+
+    <img
+        src=""
+        alt="Enlarged vehicle photograph"
+        id="lightboxImage"
+    >
+
+    <button
+        type="button"
+        class="lightbox-next"
+        id="lightboxNext"
+        aria-label="Next image"
+    >
+        &#10095;
+    </button>
+
+    <div class="lightbox-counter" id="lightboxCounter">
+        1 / 4
+    </div>
+
+</div>
+
+
+            <!-- VEHICLE INFORMATION -->
+            <div class="details-info">
+
+                <p class="section-tag">AUTOHUB PREMIUM COLLECTION</p>
+
+                <h1 id="detailName">Toyota Harrier</h1>
+
+                <h2 class="detail-price" id="detailPrice">
+                    KSh 3,500,000
+                </h2>
+
+                <p id="detailDescription">
+                    A stylish luxury SUV designed for comfort,
+                    performance and everyday driving.
+                </p>
+
+                <h3>Vehicle Specifications</h3>
+
+                <div class="specifications">
+
+                    <div class="spec-item">
+                        <span>Brand</span>
+                        <strong id="detailBrand">Toyota</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Body Type</span>
+                        <strong id="detailBody">SUV</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Transmission</span>
+                        <strong id="detailTransmission">Automatic</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Fuel Type</span>
+                        <strong id="detailFuel">Petrol</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Condition</span>
+                        <strong id="detailCondition">Used</strong>
+                    </div>
+
+                    <div class="spec-item">
+                        <span>Availability</span>
+                        <strong id="detailAvailability">Available</strong>
+                    </div>
+
+                </div>
+
+                <div class="detail-actions">
+
+                    <a
+                        href="#"
+                        id="whatsappLink"
+                        class="btn whatsapp-btn"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        ENQUIRE ON WHATSAPP
+                    </a>
+
+                    <a href="contact.html" class="contact-btn">
+                        CONTACT DEALER
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VEHICLE DESCRIPTION -->
+    <section class="vehicle-description">
+
+        <h2>ABOUT THIS VEHICLE</h2>
+
+        <p id="longDescription">
+            Experience quality, comfort and reliability with
+            this carefully selected vehicle from AutoHub Motors.
+            Contact our dealership for more information.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2>AUTOHUB <span>MOTORS</span></h2>
+                <p>Quality Cars. Trusted Service.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="cars.html">Our Cars</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="current-year">2026</span>
+            AutoHub Motors. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

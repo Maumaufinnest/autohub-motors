@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Cars | AutoHub Motors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">
+            AUTOHUB <span>MOTORS</span>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="cars-banner">
+        <h1>OUR VEHICLES</h1>
+        <p>Discover quality vehicles for every journey.</p>
+    </section>
+
+
+    <!-- VEHICLE COLLECTION -->
+    <section class="cars-section">
+
+        <p class="section-tag">EXPLORE OUR COLLECTION</p>
+
+        <h2>FIND YOUR PERFECT CAR</h2>
+
+        <!-- SEARCH AND FILTER -->
+        <div class="car-filters">
+
+            <input
+                type="text"
+                id="carSearch"
+                placeholder="Search by car name..."
+            >
+
+            <select id="brandFilter">
+                <option value="">All Brands</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Mercedes">Mercedes</option>
+                <option value="BMW">BMW</option>
+                <option value="Nissan">Nissan</option>
+            </select>
+
+            <select id="priceFilter">
+                <option value="">All Prices</option>
+                <option value="3000000">Below KSh 3M</option>
+                <option value="5000000">Below KSh 5M</option>
+                <option value="7000000">Below KSh 7M</option>
+            </select>
+
+            <select id="sortCars">
+                <option value="">Sort Vehicles</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+
+        </div>
+
+
+        <!-- CAR LIST -->
+        <div class="car-container" id="allCars">
+
+            <div class="car-card"
+                 data-name="Toyota Harrier"
+                 data-brand="Toyota"
+                 data-price="3500000">
+
+                <img src="images/car1.jpg" alt="Toyota Harrier">
+
+                <h3>Toyota Harrier</h3>
+
+                <p>Luxury SUV | Automatic</p>
+
+                <h4>KSh 3,500,000</h4>
+
+                <a href="car-details.html?id=harrier">View Details</a>
+
+            </div>
+
+
+            <div class="car-card"
+                 data-name="Mercedes Benz C-Class"
+                 data-brand="Mercedes"
+                 data-price="4200000">
+
+                <img src="images/car2.jpg" alt="Mercedes Benz C-Class">
+
+                <h3>Mercedes Benz C-Class</h3>
+
+                <p>Luxury Sedan | Automatic</p>
+
+                <h4>KSh 4,200,000</h4>
+
+                <a href="car-details.html?id=mercedes">View Details</a>
+            </div>
+
+
+            <div class="car-card"
+                 data-name="Toyota Land Cruiser"
+                 data-brand="Toyota"
+                 data-price="6800000">
+
+                <img src="images/car3.jpg" alt="Toyota Land Cruiser">
+
+                <h3>Toyota Land Cruiser</h3>
+
+                <p>4x4 SUV | Automatic</p>
+
+                <h4>KSh 6,800,000</h4>
+
+                <a href="car-details.html?id=landcruiser">View Details</a>
+
+            </div>
+
+
+            <div class="car-card"
+                 data-name="BMW X5"
+                 data-brand="BMW"
+                 data-price="5500000">
+
+                <img src="images/car4.jpg" alt="BMW X5">
+
+                <h3>BMW X5</h3>
+
+                <p>Luxury SUV | Automatic</p>
+
+                <h4>KSh 5,500,000</h4>
+
+                <a href="car-details.html?id=bmw">View Details</a>
+
+            </div>
+
+
+            <div class="car-card"
+                 data-name="Nissan X-Trail"
+                 data-brand="Nissan"
+                 data-price="2800000">
+
+                <img src="images/car5.jpg" alt="Nissan X-Trail">
+
+                <h3>Nissan X-Trail</h3>
+
+                <p>Family SUV | Automatic</p>
+
+                <h4>KSh 2,800,000</h4>
+
+                <a href="car-details.html?id=nissan">View Details</a>
+
+            </div>
+
+        </div>
+
+        <p id="noCars" class="no-cars" hidden>
+            No vehicles found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2>AUTOHUB <span>MOTORS</span></h2>
+                <p>Quality Cars. Trusted Service.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="cars.html">Our Cars</a></p>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="current-year">2026</span>
+            AutoHub Motors. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | AutoHub Motors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">
+            AUTOHUB <span>MOTORS</span>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            &#9776;
+        </button>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We Are Here to Help You Find Your Perfect Car</p>
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-section">
+
+        <div class="contact-heading">
+            <h2>Get In Touch With Us</h2>
+            <p>
+                Have a question about a vehicle or need assistance?
+                Contact our team. We would love to hear from you.
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- CONTACT DETAILS -->
+            <div class="contact-info">
+
+                <div class="contact-card">
+                    <h3>Phone Number</h3>
+                    <p>+254 701 499 238</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Email Address</h3>
+                    <p>magorejamin0@gmail.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Our Location</h3>
+                    <p>Kenya</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday</p>
+                    <p>8:00 AM - 6:00 PM</p>
+                </div>
+
+                <a href="https://wa.me/254700000000"
+                   class="whatsapp-btn"
+                   target="_blank"
+                   rel="noopener">
+                    Chat With Us on WhatsApp
+                </a>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-container">
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name"
+                               placeholder="Enter your full name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone"
+                               placeholder="Enter your phone number"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject"
+                               placeholder="What is your enquiry about?"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="6"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+
+                    <p id="formMessage"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="contact-cta">
+        <h2>Looking for Your Next Car?</h2>
+        <p>Explore our available vehicles and find the right one for you.</p>
+        <a href="cars.html" class="btn">Explore Our Cars</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <span id="year"></span> AutoHub Motors.
+            All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
